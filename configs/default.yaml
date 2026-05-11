@@ -1,0 +1,27 @@
+# Default SCOUT configuration
+# Parameters follow the paper (Gao et al.) where specified.
+
+# BFS hop parameters
+k0: 1       # initial hop radius around target file
+kmax: 10    # maximum hop radius
+
+# Round budget (T in the paper)
+T: 20
+
+# LLM sampling
+temperature: 0.0
+max_tokens: 4096
+
+# Per-action observation limits (CLAUDE.md section 5, rule 7)
+view_function_token_limit: 4000
+view_index_entry_limit: 200
+
+# Retry policy (CLAUDE.md section 5, rule 5)
+max_parse_retries: 3
+
+# Storage
+cache_dir: data/repos_cache
+results_dir: results/traces
+
+# Default backend
+backend: deepseek-v3
